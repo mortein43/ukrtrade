@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Ukrtrade Group – bunuri și servicii de calitate",
+    "description": "Ukrtrade Group — o companie cu produse de calitate. Aflați mai multe despre avantajele noastre."
+  },
+  "contactPage": {
+    "title": "Contactați-ne | Ukrtrade Group SRL",
+    "description": "Contactați Ukrtrade Group SRL — suntem bucuroși să răspundem întrebărilor dvs. și să discutăm oportunități de colaborare."
+  },
+  "aboutPage": {
+    "title": "Despre Ukrtrade Group SRL",
+    "description": "Ukrtrade Group SRL este o companie tânără și dinamică, specializată în import, export și comerț angro cu diverse produse."
+  },
+  "validateNameFromForm": "Numele este obligatoriu",
+  "validateEmail": "E-mail este necesar",
+  "validateEmailFormat": "Format e-mail invalid",
+  "validatePhone": "Număr de telefon necesar",
+  "validatePhoneFormat": "Format incorect al telefonului",
+  "validateMessage": "Notificarea este necesară",
+  "home": "Acasă",
+  "about us": "Despre noi",
+  "contact": "Contacte",
+  "categories": "Categorii",
+  "contactUs": "Contactați-ne",
+  "name": "Nume și prenume",
+  "email": "E-mail",
+  "phone": "Telefon",
+  "message": "Mesaje",
+  "send": "Trimiteți",
+  "price": "Preț",
+  "features": "Caracteristici",
+  "formSentSuccessfully": "Vă mulțumim, vom reveni cu siguranță la dvs",
+  "back": "Înapoi",
+  "loading": "Încărcare...",
+  "about.h1": "Despre Ukrtrade Group SRL",
+  "about.companyIntro": "<bold>Ukrtrade Group SRL</bold>este o companie tânără și dinamică, specializată în <bold>importul, exportul și comerțul en-gros</bold> cu o gamă variată de produse.",
+  "about.reputation": "Deși suntem o prezență nouă pe piață, ne-am afirmat rapid ca un partener de încredere la nivel internațional, datorită abordării flexibile, standardelor ridicate de servicii și profesionalismului echipei noastre.",
+  "about.fields": "Activăm în domenii precum:",
+  "about.fields.list": [
+    "<bold>Ingrediente alimentare</bold> (ex. pastă de roșii, parafină alimentară)",
+    "<bold>Materii prime industriale</bold> (ex. parafină tehnică, uleiuri)",
+    "<bold>Produse de larg consum</bold>. Ne extindem constant portofoliul pentru a răspunde cerințelor clienților și evoluțiilor pieței."
+  ],
+  "about.goal": "Scopul nostru este să construim o punte eficientă între producători și consumatori finali, oferind <bold>condiții comerciale avantajoase, livrări stabile și produse de înaltă calitate.</bold>",
+  "about.partners": "Colaborăm activ cu furnizori din Europa și Asia, ceea ce ne permite să reacționăm rapid la schimbările pieței.",
+  "about.whyChooseUs": "De ce să alegi Ukrtrade Group SRL:",
+  "about.advantages.list": [
+    "Abordare personalizată pentru fiecare client",
+    "Garanția calității produselor și suport documentar complet",
+    "Condiții flexibile de plată și reduceri pentru clienții fideli",
+    "Logistică completă “la cheie”"
+  ],
+  "about.closing": "Suntem deschiși către noi parteneriate și dezvoltare. Dacă sunteți în căutarea unui furnizor sau partener de export de încredere, <bold>Ukrtrade Group SRL</bold> este alegerea ideală.",
+  "contacts.adress": "Adresă",
+  "contacts.address.street": "Șoseaua Mihai Bravu nr.255, ",
+  "contacts.address.floor": "Subsol, Modul S 162 ",
+  "contacts.address.city": "030302, Sector 3, Bucuresti, ",
+  "contacts.address.country": "Romania",
+  "contacts.regNumber": "Reg. com.: ",
+  "contacts.email": "E-mail: ",
+  "contacts.phone": "Telefon: "
+}

@@ -1,0 +1,62 @@
+{
+  "meta": {
+    "title": "Ukrtrade Group – quality goods and services",
+    "description": "Ukrtrade Group — a company with quality products. Find out more about our advantages."
+  },
+  "contactPage": {
+    "title": "Contact Us | Ukrtrade Group SRL",
+    "description": "Contact Ukrtrade Group SRL — we are happy to answer your questions and discuss partnership opportunities."
+  },
+  "aboutPage": {
+    "title": "About Ukrtrade Group SRL",
+    "description": "Ukrtrade Group SRL is a young and dynamic company specializing in import, export, and wholesale trade of various products."
+  },
+  "validateNameFromForm": "Name is required",
+  "validateEmail": "E-mail is required",
+  "validateEmailFormat": "Format e-mail invalid",
+  "validatePhone": "Required telephone number",
+  "validatePhoneFormat": "Incorrect phone format",
+  "validateMessage": "Notification is required",
+  "home": "Home",
+  "about us": "About us",
+  "contact": "Contacts",
+  "categories": "Categories",
+  "contactUs": "Contact us",
+  "name": "Name",
+  "email": "E-mail",
+  "phone": "Phone",
+  "message": "Message",
+  "send": "Send",
+  "price": "Price",
+  "features": "Features",
+  "formSentSuccessfully": "Thank you, we will definitely get back to you",
+  "back": "Back",
+  "loading": "Loading...",
+  "about.h1": "About Ukrtrade Group SRL",
+  "about.companyIntro": "<bold>Ukrtrade Group SRL</bold> is a young and dynamic company specializing in the <bold>import, export, and wholesale trade</bold> of a wide range of products.",
+  "about.reputation": "Despite being relatively new to the market, we have quickly established ourselves as a reliable partner internationally thanks to our flexible approach, high service standards, and the professionalism of our team.",
+  "about.fields": "We operate in sectors such as:",
+  "about.fields.list": [
+    "<bold>Food ingredients</bold> (e.g. tomato paste, food-grade paraffin)",
+    "<bold>Industrial raw materials</bold> (e.g. technical paraffin, oils)",
+    "<bold>Consumer goods</bold>. We constantly expand our product portfolio to meet market demand and customer needs."
+  ],
+  "about.goal": "Our goal is to build an efficient bridge between manufacturers and end users by providing <bold>competitive conditions, reliable supply chains, and high-quality products.</bold>",
+  "about.partners": "We actively develop partnerships with suppliers across Europe and Asia, allowing us to respond quickly to market challenges.",
+  "about.whyChooseUs": "Why Choose Ukrtrade Group SRL:",
+  "about.advantages.list": [
+    "Personalized approach to each client",
+    "Guaranteed product quality and full documentation support",
+    "Flexible payment terms and discounts for regular customers",
+    "Full turnkey logistics support"
+  ],
+  "about.closing": "We are open to new connections, cooperation, and growth. If you are looking for a reliable supplier or export partner, <bold>Ukrtrade Group SRL</bold> is the right choice.",
+  "contacts.adress": "Address",
+  "contacts.address.street": "Șoseaua Mihai Bravu, No. 255, ",
+  "contacts.address.floor": "Basement, Module S 162 ",
+  "contacts.address.city": "030302, Sector 3, Bucharest, ",
+  "contacts.address.country": "Romania",
+  "contacts.regNumber": "Registration number: ",
+  "contacts.email": "E-mail: ",
+  "contacts.phone": "Phone: "
+}

@@ -1,0 +1,11 @@
+.hide-footer {
+  transform: translateY(calc(100% - 2.5rem));
+}
+
+.footer-hidden {
+  transform: translateY(calc(100% - 2.5rem));
+}
+
+.show-footer {
+  transform: translateY(calc(100% - 15.25rem));
+}
